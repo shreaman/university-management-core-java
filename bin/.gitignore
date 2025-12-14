@@ -1,0 +1,21 @@
+# Java
+*.class
+*.log
+
+# IDE
+.idea/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Conda / Python (ignore completely)
+.conda/
+__pycache__/
+
+# Build
+bin/
+out/
